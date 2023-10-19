@@ -1,6 +1,6 @@
 ## Overview
-- Tutorials
-- Community Created Dashboards
+- [Tutorials](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#tutorials)
+- [Community Created Dashboards](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#tutorials)
 
 ## Official Documentation
 - Reference the official Turbonomic documentation to understand how SaaS Reporting functionality works: <br>https://www.ibm.com/docs/en/tarm/latest?topic=documentation-integration-saas-reporting
