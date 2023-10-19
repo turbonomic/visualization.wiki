@@ -3,8 +3,16 @@
 - Community Created Dashboards
 
 ## Official Documentation
-Please reference the official documentation to understand how Turbonomic's SaaS Reporting functionality works:
-- https://www.ibm.com/docs/en/tarm/latest?topic=documentation-integration-saas-reporting
+- Reference the official Turbonomic documentation to understand how SaaS Reporting functionality works: <br>https://www.ibm.com/docs/en/tarm/latest?topic=documentation-integration-saas-reporting
+- Reference the official ThoughtSpot documentation for general information on using the platform:<br>https://docs.thoughtspot.com/cloud/latest/business-user
 
+## Tutorials
+Along with the official documentation, tutorials cover step-by-step guides for interacting with Turbonomic data in Thoughtspot.
+- Creating Custom Answers: 
+  - Action Worksheet
+  - Entity Metrics Worksheet
+  - Cloud Entities Worksheet
+- How to Import an Answer/Pinboard
 
-
+## Community Created Dashboards
+*link to repository with dashboards
