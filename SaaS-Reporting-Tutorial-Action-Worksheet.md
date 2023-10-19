@@ -1,4 +1,8 @@
-We'll show an example of how to create a query referencing data from the "Actions Worksheet". Specifically, we'll create an Answer that shows the actions Turbo has executed over the past 30 days.
+We'll show an example of how to create a query referencing data from the "Actions Worksheet". Specifically, we'll create an Answer that shows the actions Turbo has executed over the past 30 days.<br>
+<p align="center">
+<img src="https://github.com/turbonomic/visualization/assets/30292381/58567b93-c591-4da2-989b-1cbac8ff3efd" width="800">
+</p>
+
 
 1. Login to Thoughtspot.
 2. Click on the `Search data` button on the top.<br>
@@ -12,15 +16,20 @@ We'll show an example of how to create a query referencing data from the "Action
       <img src="https://github.com/turbonomic/visualization/assets/30292381/26610066-4abf-4abf-bcc1-239285b9fa49" width="250">
    2. From the drop-down, select `Last`. Then fill out `30` and `Days`. Click `Apply`.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/51083bbc-50ab-46d9-8a1d-37f9024c9583" width="500">
-   3. On the left-hand side, hover your mouse over `State` and click the `filter` icon.
-   4. A list of possible "states" will appear. Check the box for `SUCCEEDED`. Click `Apply`.
+   3. On the left-hand side, hover your mouse over `State` and click the `filter` icon.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/17bce271-2502-4201-bef8-ff1a2f50ceb2" width="250">
+   4. A list of possible "states" will appear. Check the box for `SUCCEEDED`. Click `Apply`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/8c7f094c-931d-43fb-9fd3-f0390b4a2ee7" width="350">
 6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
    - `Datetime (UTC)` - when an action was executed
    - `Description` - a brief description of what the action was
    - `Type` - the type of action taken (move, resize, delete, etc)
    - `Target Type` - the entity the action was taken on (vm, container pod, volume, etc)
-   - `Environment` - the environment where the entity lives (cloud, on-prem, hybrid)
-7. To run the query, click `Go` in the top right corner. Data should now populate in the table showing all the actions that succeeded in the last 30 days.
+   - `Environment` - the environment where the entity lives (cloud, on-prem, hybrid)<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/114d22a7-ef0a-4f00-a6e8-79eb8591b3c8" width="800">
+7. To run the query, click `Go` in the top right corner. Data should now populate in the table showing all the actions that succeeded in the last 30 days.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/cb4f20da-cf28-420f-8e0e-9e35257f7ff2" width="800">
+
 8. By default, the `Datetime (UTC)` is showing the data by Month-Year. Let's change that to show the day the action was executed. In the query bar at the top, type `daily` and click `Go`.
 9. In order to visualize this data, we need to add a metric. In the query bar at the top, type `unique count id` and click `Go`.
 10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.
