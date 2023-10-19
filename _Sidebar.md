@@ -1,6 +1,17 @@
 [Turbonomic Visualization Wiki](https://github.com/turbonomic/visualization/wiki)
 
 <details open>
+<summary>Embedded Reporting</summary>
+  
+1. [Overview](https://github.com/turbonomic/visualization/wiki/Embedded-Reporting#overview)
+2. [Official Documentation](https://github.com/turbonomic/visualization/wiki/Embedded-Reporting#official-documentation)
+3. [Tutorials](https://github.com/turbonomic/visualization/wiki/Embedded-Reporting#tutorials)
+   - [How to Import a Report](https://github.com/turbonomic/visualization/tree/main/embedded-visualization#readme)
+4. [Community Reports](https://github.com/turbonomic/visualization/tree/main/embedded-visualization)
+
+</details>
+
+<details open>
 <summary>SaaS Reporting</summary>
   
 1. [Overview](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#overview)
@@ -11,6 +22,6 @@
      - Entity Metrics Worksheet
      - Cloud Entities Worksheet
    - How to Import Community Answers/Pinboards
-4. [Community Created Dashboard](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#community-created-dashboards)
+4. [Community Dashboard](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#community-created-dashboards)
 
 </details>
