@@ -12,7 +12,7 @@ Along with the official documentation, tutorials cover step-by-step guides for i
   - Action Worksheet
   - Entity Metrics Worksheet
   - Cloud Entities Worksheet
-- How to Import an Answer/Pinboard
+- How to Import an Answer/Liveboard
 
-## Community Created Dashboards
+## Community Answers & Liveboards
 *link to repository with dashboards
