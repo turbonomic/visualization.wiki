@@ -18,7 +18,7 @@
 2. [Official Documentation](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#official-documentation)
 3. [Tutorials](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#tutorials)
    - Creating Custom Answers
-     - Action Worksheet
+     - [Action Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Action-Worksheet)
      - Entity Metrics Worksheet
      - Cloud Entities Worksheet
    - How to Import Community Answers/Pinboards
