@@ -1,6 +1,6 @@
 ## Overview
-- Tutorials
-- Community Created Dashboards
+- [Tutorials](https://github.com/turbonomic/visualization/wiki/Embedded-Reporting#tutorials)
+- [Community Reports](https://github.com/turbonomic/visualization/tree/main/embedded-visualization))
 
 ## Official Documentation
 - Reference the official Turbonomic documentation to understand how Embedded Reporting works: <br>https://www.ibm.com/docs/en/tarm/latest?topic=documentation-integration-embedded-reporting
