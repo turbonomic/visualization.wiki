@@ -29,9 +29,11 @@ We'll show an example of how to create a query referencing data from the "Action
    <img src="https://github.com/turbonomic/visualization/assets/30292381/114d22a7-ef0a-4f00-a6e8-79eb8591b3c8" width="800">
 7. To run the query, click `Go` in the top right corner. Data should now populate in the table showing all the actions that succeeded in the last 30 days.<br>
    <img src="https://github.com/turbonomic/visualization/assets/30292381/cb4f20da-cf28-420f-8e0e-9e35257f7ff2" width="800">
+8. By default, the `Datetime (UTC)` is showing the data by Month-Year. Let's change that to show the day the action was executed. In the query bar at the top, type `daily` and click `Go`.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/c8b6b05e-6c1b-4ffe-ab68-577f42257d61" width="650">
+9. In order to visualize this data, we need to add a metric. In the query bar at the top, type `unique count id` and click `Go`.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/cd99aec7-e0f8-431e-a863-d69a92fc69e2" width="900">
 
-8. By default, the `Datetime (UTC)` is showing the data by Month-Year. Let's change that to show the day the action was executed. In the query bar at the top, type `daily` and click `Go`.
-9. In order to visualize this data, we need to add a metric. In the query bar at the top, type `unique count id` and click `Go`.
 10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.
 11. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.
 12. Select `Stacked Column`.
