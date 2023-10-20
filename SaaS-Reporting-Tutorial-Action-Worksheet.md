@@ -33,8 +33,9 @@ We'll show an example of how to create a query referencing data from the "Action
    <img src="https://github.com/turbonomic/visualization/assets/30292381/c8b6b05e-6c1b-4ffe-ab68-577f42257d61" width="650">
 9. In order to visualize this data, we need to add a metric. In the query bar at the top, type `unique count id` and click `Go`.<br>
    <img src="https://github.com/turbonomic/visualization/assets/30292381/cd99aec7-e0f8-431e-a863-d69a92fc69e2" width="900">
+10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/18cb558e-6f16-4c78-9613-87ce6310a7bb" width="400">
 
-10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.
 11. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.
 12. Select `Stacked Column`.
 13. Click on the `Edit chart configuration` (gear) button on the right.
