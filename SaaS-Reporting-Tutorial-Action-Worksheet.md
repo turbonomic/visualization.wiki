@@ -35,10 +35,12 @@ We'll show an example of how to create a query referencing data from the "Action
    <img src="https://github.com/turbonomic/visualization/assets/30292381/cd99aec7-e0f8-431e-a863-d69a92fc69e2" width="900">
 10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/18cb558e-6f16-4c78-9613-87ce6310a7bb" width="400">
-
-11. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.
-12. Select `Stacked Column`.
-13. Click on the `Edit chart configuration` (gear) button on the right.
+11. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/645fa3a6-9129-4085-b33f-ef42498889d3" width="350">
+12. Select `Stacked Column`.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/cbcbcdb3-870d-4342-88ff-fd7d767509f6" width="300">
+13. Click on the `Edit chart configuration` (gear) button on the right.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/8d3810ae-6afb-4c3f-82e6-cb0795bda30c" width="300">
 14. Drag the entities according to the following organization:
     - X-axis:
       - `Daily Datetime (UTC)`
@@ -49,11 +51,14 @@ We'll show an example of how to create a query referencing data from the "Action
       - `Target Type`
       - `Type`
     - Not visualized
-      - `Description`
+      - `Description`<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/4e6cda16-49dd-4eb5-8ec9-696cf35aeba6" width="250">
 15. Click `Apply`
-16. Your query and visualization are complete! You can now see the trend of executed actions over the last 30 days organized by Environment, Entity Type, and Action Type.
-17. Now let's save this visualization (Thoughtspot terminology: Answer). Click on the `More` icon (three dots) and select `Save`. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
+16. Your query and visualization are complete! You can now see the trend of executed actions over the last 30 days organized by Environment, Entity Type, and Action Type.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/59f56367-4ee7-4bab-b4da-47f5e5f3f07f" width="700">
+17. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/811cec07-9fe5-4c21-bf46-d439260d441d" width="350">
+18. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
     - Name: `Action Execution Trend`
     - Description: `Actions executed in the last 30 days organized by Environment, Entity Type, and Action Type.`
-18. Now, let's assign this A
-18
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/28c06607-8191-4c78-b373-89d64f3992cd" width="400">
