@@ -10,3 +10,19 @@ We'll show an example of how to create a query referencing data from the "Entity
    <img src="https://github.com/turbonomic/visualization/assets/30292381/c7baad37-e9c4-4636-9e31-3d92c457f7c3" width="600">
 3. On the left, locate the `Sources` section. Click on the wrench to select a source.<br>
    <img src="https://github.com/turbonomic/visualization/assets/30292381/96c9454f-b503-4cf7-ae19-ce909a62f18c" width="200">
+4. In the Worksheets section, check the box for the `Entity Metrics` worksheet. Click Done.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/1ca30af8-39b5-4268-9589-5d13e617b8a1" width="400">
+5. Let's add some filters first to help speed up the query.
+   1. On the left-hand side, hover your mouse over `Time` and click the filter icon.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/4c36376b-e8ec-4140-8f3b-4e074a0da429" width="250">
+   2. From the drop-down, select `Last`. Then fill out `30` and `Days`. Click `Apply`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/3dd9f243-ce9b-4a87-b90c-61fee5df647c" width="400">
+   3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.
+   4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metrics Type in Entity Metrics`.
+6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
+   
+
+
+   5. In the query bar at the top, type `name`. A drop-down will appear with suggested column, click the `name` for `Entity Metrics`.
+   6. In the query bar at the top, type `Metric Type`. A drop-down will appear with suggested column, click the `Metric Type` for `Entity Metrics`.
+   7. 
