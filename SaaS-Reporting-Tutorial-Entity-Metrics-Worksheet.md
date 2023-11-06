@@ -20,7 +20,11 @@ We'll show an example of how to create a query referencing data from the "Entity
    3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.
    4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metrics Type in Entity Metrics`.
 6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
-   
+   - `Name` - the name of the VM
+   - `Metric Type` - the metric name
+7. Now let's plot a few different utilization values. 
+   1. In the query bar at the top, type `average Utilization`. A drop-down will appear suggested values, click the `Utilization` from `Entity Metrics`.
+   2. In the query bar at the top, type `max Utilization`. A drop-down will appear suggested values, click the `Utilization` from `Entity Metrics`.
 
 
    5. In the query bar at the top, type `name`. A drop-down will appear with suggested column, click the `name` for `Entity Metrics`.
