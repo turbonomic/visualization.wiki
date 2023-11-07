@@ -17,33 +17,63 @@ We'll show an example of how to create a query referencing data from the "Entity
       <img src="https://github.com/turbonomic/visualization/assets/30292381/4c36376b-e8ec-4140-8f3b-4e074a0da429" width="250">
    2. From the drop-down, select `Last`. Then fill out `30` and `Days`. Click `Apply`.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/3dd9f243-ce9b-4a87-b90c-61fee5df647c" width="400">
-   3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.
-   4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metrics Type in Entity Metrics`.
+   3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/9eb3cb8a-6672-42f2-b083-aa24cef2fb82" width="400">
+   4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metrics Type in Entity Metrics`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/56be5c7b-4a2e-48b9-a21d-b7b858c18062" width="400">
 6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
    - `Name` - the name of the VM
-   - `Metric Type` - the metric name
+   - `Metric Type` - the metric name<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/d551b06a-fc91-496b-be46-8f677b3f94b1" width="800">
 7. Now let's plot a few different utilization values. 
-   1. In the query bar at the top, type `average Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.
+   1. In the query bar at the top, type `average Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/1732702c-3231-47e4-b8b8-9902ab05279e" width="600">
    2. In the query bar at the top, type `max Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/d55e2918-2e27-4028-a070-be0c8c9fb8dc" width="600">
 8. Now let's add a formula that converts the latest vMem value from KB to GB for better legibility. 
-   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.
-   2. In the `Formula name` box, type `Latest Capacity (GB)`.
-   3. In the formula box, type the following: `if (group_max(Time) = Time ) then if (Metric Type = 'vmem') then Capacity/1024/1024 else Capacity else null`
+   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/af5c35f1-6ce6-47e3-b47b-87fddfb83073" width="250">
+   2. In the `Formula name` box, type `Latest Capacity (GB)`.<br>
+   3. In the formula box, type the following: `if (group_max(Time) = Time ) then if (Metric Type = 'vmem') then Capacity/1024/1024 else Capacity else null`<br>
    4. Click `Save`
 9. Now let's add a formula that calculates the 95th Percentile.
-   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.
-   2. In the `Formula name` box, type `95th Percentile`.
-   3. In the formula box, type the following: `percentile(Utilization,95,'asc')`
+   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
+   2. In the `Formula name` box, type `95th Percentile`.<br>
+   3. In the formula box, type the following: `percentile(Utilization,95,'asc')`<br>
    4. Click `Save`
-10. Now let's sort and filter to show the Top 50 vMem consumers by 95th percentile. In the query box at the top, type `top 50 by 95th Percentile`.
+10. Now let's sort and filter to show the Top 50 vMem consumers by 95th percentile. In the query box at the top, type `top 50 by 95th Percentile`.<br>
 11. For legibility, let's set the Number format to be a "percentage" for the 95th Percentile column. 
-    1. Hover over the `95th Percentile` column and click the three dots > click `Number Format`
-    2. In the right sidebar, in the `Category` drop down, select `Percentage`.
-12. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.
+    1. Hover over the `95th Percentile` column and click the three dots > click `Number Format`<br>
+    2. In the right sidebar, in the `Category` drop down, select `Percentage`.<br>
+12. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.<br>
 13. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
     - Name: `Top 50 VMs by VMem 95th Percentile`
-    - Description: `Plotting: Max, 95P, Average.`
+    - Description: `Plotting: Max, 95P, Average.`<br>
 14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`. 
-
-Optional Visualization:
-1. 
+15. Optional: Visualization and Legibility Improvements<br>
+    1. To visualize the difference between a VM's Maximum, 95th Percentile, and Average vMem values, let's switch to the chart View. Click on the `View Chart` icon beneath the query bar.
+    2. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.<br>
+    3. Select `Column`.<br>
+    4. Click on the `Edit chart configuration` (gear) button on the right.<br>
+    5. Drag the entities according to the following organization:
+       - X-axis
+         - `Name`
+       - Y-axis
+         - `Maximum Utilization`
+         - `95th Percentile`
+         - `Average Utilization`
+       - Slice with color
+         - Leave empty
+       - Not visualized
+         - `Metric Type`
+         - `Latest Capacity (GB)`
+    6. Click `Apply`
+    7. For legibility, if any Y-axis legends are plotted on the right, you can position them on the left by clicking on the Y-axis title drop-down > `Position` > `Left`
+    8. For legibility, set the maximum Y-axis values to be 150% (1.5). 
+       1. Click on each of the 3 y-axis title drop-down menus > `Edit`.
+       2. In the `Max` text box, type `1.5`
+    9. For legibility, add a X-axis gridlines. 
+       1. Click on the `Edit chart configuration` (gear) button on the right.<br>
+       2. Check the boxes for `X-axis gridlines` and `Y-axis gridlines`.
+    10. Now let's save this visualization again. Click on the `More` icon (three dots) and select `Save`.<br>
+16. Your query and visualization are complete! You can now see the Top 50 VMs by vMem utilization.
