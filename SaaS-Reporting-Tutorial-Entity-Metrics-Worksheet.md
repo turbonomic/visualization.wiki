@@ -59,12 +59,17 @@ We'll show an example of how to create a query referencing data from the "Entity
     <img src="https://github.com/turbonomic/visualization/assets/30292381/7126ffc9-4c7e-4152-a1f5-5143eddf237c" width="350">
 14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="350">
-15. Optional: Visualization and Legibility Improvements<br>
+15. You now have a table showing the Top 50 VMs by vMem utilization. Continue to the optional steps to visualize this on a chart.
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/16c23914-8c7e-47d1-a4a1-6cfd6f6981a3" width="700">
+
+16. **Optional**: Visualization and Legibility Improvements
     1. To visualize the difference between a VM's Maximum, 95th Percentile, and Average vMem values, let's switch to the chart View. Click on the `View Chart` icon beneath the query bar.<br>
-    2. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.<br>
-    3. Select `Column`.<br>
-    4. Click on the `Edit chart configuration` (gear) button on the right.<br>
-    5. Drag the entities according to the following organization:
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/06b0c777-0fae-4b8d-b54c-96e9deccde40" width="350">
+    2. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right and select `Column`.<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/3b8d71b7-fe93-4009-bc15-b5df8d6dd69f" width="350">
+    3. Click on the `Edit chart configuration` (gear) button on the right.<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/6d958bfd-0e24-4c04-988d-33ae4bf3a57e" width="350">
+    4. Drag the entities according to the following organization:
        - X-axis
          - `Name`
        - Y-axis
@@ -76,13 +81,19 @@ We'll show an example of how to create a query referencing data from the "Entity
        - Not visualized
          - `Metric Type`
          - `Latest Capacity (GB)`<br>
-    6. Click `Apply`
-    7. For legibility, if any Y-axis legends are plotted on the right, you can position them on the left by clicking on the Y-axis title drop-down > `Position` > `Left`<br>
-    8. For legibility, set the maximum Y-axis values to be 150% (1.5). 
-       1. Click on each of the 3 y-axis title drop-down menus > `Edit`.<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/496fe284-c61f-4606-95fa-562fc61caed3" width="250">
+    5. Click `Apply`
+    6. For legibility, if any Y-axis legends are plotted on the right, you can position them on the left by clicking on the Y-axis title drop-down > `Position` > `Left`<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/9744e865-817a-4066-86ab-9822d2df43ac" width="400">
+    7. For legibility, set the maximum Y-axis values to be 150% (1.5). 
+       1. Click on one of the y-axis title drop-down menus > `Edit`.<br>
+          <img src="https://github.com/turbonomic/visualization/assets/30292381/f30ffb7e-9ea2-4646-b8f0-54ba0e4f1bdf" width="250">
        2. In the `Max` text box, type `1.5`<br>
-    9. For legibility, add a X-axis gridlines. 
-       1. Click on the `Edit chart configuration` (gear) button on the right.<br>
-       2. Check the boxes for `X-axis gridlines` and `Y-axis gridlines`.<br>
-    10. Now let's save this visualization again. Click on the `More` icon (three dots) and select `Save`.<br>
-16. Your query and visualization are complete! You can now see the Top 50 VMs by vMem utilization.<br>
+          <img src="https://github.com/turbonomic/visualization/assets/30292381/d443d54c-70c6-4e63-8b6b-ceef648160f0" width="250">
+       3. Repeat for all 3 y-axis (Max, 95th Percentile, Average)
+    8. For legibility, add X-axis gridlines. Click on the `Edit chart configuration` (gear) button on the right > select the `Settings` tab > check the boxes for `X-axis gridlines` and `Y-axis gridlines`.<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/bdbedc7a-4ef8-4e08-92ba-c5ec1e979aec" width="250">
+    9. Now let's save this visualization again. Click on the `More` icon (three dots) and select `Save`.<br>
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/c513ac1b-0b8e-4bfa-8d20-43f7afb50c8f" width="250">
+17. Your query and visualization are complete! You can now see the Top 50 VMs by vMem utilization.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/d40d199a-8268-4039-a633-0ed96dc44fcb" width="800">
