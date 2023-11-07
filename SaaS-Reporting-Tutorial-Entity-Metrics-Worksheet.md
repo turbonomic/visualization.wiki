@@ -23,10 +23,27 @@ We'll show an example of how to create a query referencing data from the "Entity
    - `Name` - the name of the VM
    - `Metric Type` - the metric name
 7. Now let's plot a few different utilization values. 
-   1. In the query bar at the top, type `average Utilization`. A drop-down will appear suggested values, click the `Utilization` from `Entity Metrics`.
-   2. In the query bar at the top, type `max Utilization`. A drop-down will appear suggested values, click the `Utilization` from `Entity Metrics`.
+   1. In the query bar at the top, type `average Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.
+   2. In the query bar at the top, type `max Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.
+8. Now let's add a formula that converts the latest vMem value from KB to GB for better legibility. 
+   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.
+   2. In the `Formula name` box, type `Latest Capacity (GB)`.
+   3. In the formula box, type the following: `if (group_max(Time) = Time ) then if (Metric Type = 'vmem') then Capacity/1024/1024 else Capacity else null`
+   4. Click `Save`
+9. Now let's add a formula that calculates the 95th Percentile.
+   1. On the left-hand sidebar, locate `Formulas` and click the `+` button.
+   2. In the `Formula name` box, type `95th Percentile`.
+   3. In the formula box, type the following: `percentile(Utilization,95,'asc')`
+   4. Click `Save`
+10. Now let's sort and filter to show the Top 50 vMem consumers by 95th percentile. In the query box at the top, type `top 50 by 95th Percentile`.
+11. For legibility, let's set the Number format to be a "percentage" for the 95th Percentile column. 
+    1. Hover over the `95th Percentile` column and click the three dots > click `Number Format`
+    2. In the right sidebar, in the `Category` drop down, select `Percentage`.
+12. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.
+13. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
+    - Name: `Top 50 VMs by VMem 95th Percentile`
+    - Description: `Plotting: Max, 95P, Average.`
+14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`. 
 
-
-   5. In the query bar at the top, type `name`. A drop-down will appear with suggested column, click the `name` for `Entity Metrics`.
-   6. In the query bar at the top, type `Metric Type`. A drop-down will appear with suggested column, click the `Metric Type` for `Entity Metrics`.
-   7. 
+Optional Visualization:
+1. 
