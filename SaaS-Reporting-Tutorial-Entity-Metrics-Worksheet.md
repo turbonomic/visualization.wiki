@@ -19,7 +19,7 @@ We'll show an example of how to create a query referencing data from the "Entity
       <img src="https://github.com/turbonomic/visualization/assets/30292381/3dd9f243-ce9b-4a87-b90c-61fee5df647c" width="400">
    3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/9eb3cb8a-6672-42f2-b083-aa24cef2fb82" width="400">
-   4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metrics Type in Entity Metrics`.<br>
+   4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metric Type in Entity Metrics`.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/56be5c7b-4a2e-48b9-a21d-b7b858c18062" width="400">
 6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
    - `Name` - the name of the VM
