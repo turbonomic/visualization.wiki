@@ -90,7 +90,7 @@ We'll show an example of how to create a query referencing data from the "Entity
        2. In the `Max` text box, type `1.5`<br>
           <img src="https://github.com/turbonomic/visualization/assets/30292381/d443d54c-70c6-4e63-8b6b-ceef648160f0" width="250">
        3. Repeat for all 3 y-axis (Max, 95th Percentile, Average)
-    8. For legibility, add X-axis gridlines. Click on the `Edit chart configuration` (gear) button on the right > select the `Settings` tab > check the boxes for `X-axis gridlines` and `Y-axis gridlines`.<br>
+    8. For legibility, add X-axis and Y-axis gridlines. Click on the `Edit chart configuration` (gear) button on the right > select the `Settings` tab > check the boxes for `X-axis gridlines` and `Y-axis gridlines`.<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/bdbedc7a-4ef8-4e08-92ba-c5ec1e979aec" width="250">
     9. Now let's save this visualization again. Click on the `More` icon (three dots) and select `Save`.<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/c513ac1b-0b8e-4bfa-8d20-43f7afb50c8f" width="250">
