@@ -59,9 +59,8 @@ We'll show an example of how to create a query referencing data from the "Entity
     <img src="https://github.com/turbonomic/visualization/assets/30292381/7126ffc9-4c7e-4152-a1f5-5143eddf237c" width="350">
 14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="350">
-15. You now have a table showing the Top 50 VMs by vMem utilization. Continue to the optional steps to visualize this on a chart.
+15. You now have a table showing the Top 50 VMs by vMem utilization. Continue to the optional steps to visualize this on a chart.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/16c23914-8c7e-47d1-a4a1-6cfd6f6981a3" width="700">
-
 16. **Optional**: Visualization and Legibility Improvements
     1. To visualize the difference between a VM's Maximum, 95th Percentile, and Average vMem values, let's switch to the chart View. Click on the `View Chart` icon beneath the query bar.<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/06b0c777-0fae-4b8d-b54c-96e9deccde40" width="350">
