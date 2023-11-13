@@ -10,7 +10,7 @@
 Along with the official documentation, tutorials cover step-by-step guides for interacting with Turbonomic data in Thoughtspot.
 - Creating Custom Answers: 
   - [Action Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Action-Worksheet)
-  - Entity Metrics Worksheet
+  - [Entity Metrics Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Entity-Metrics-Worksheet)
   - Cloud Entities Worksheet
 - How to Import an Answer/Liveboard
 
