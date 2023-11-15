@@ -24,15 +24,15 @@ We'll show an example of how to create a query referencing data from the "Action
    - `Datetime (UTC)` - when an action was executed
    - `Description` - a brief description of what the action was
    - `Type` - the type of action taken (move, resize, delete, etc)
-   - `Target Type` - the entity the action was taken on (vm, container pod, volume, etc)
+   - `Entity Type` - the entity the action was taken on (vm, container pod, volume, etc)
    - `Environment` - the environment where the entity lives (cloud, on-prem, hybrid)<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/114d22a7-ef0a-4f00-a6e8-79eb8591b3c8" width="800">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/f51f0f65-a7a8-49eb-b593-616341485bd5" width="800">
 7. To run the query, click `Go` in the top right corner. Data should now populate in the table showing all the actions that succeeded in the last 30 days.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/cb4f20da-cf28-420f-8e0e-9e35257f7ff2" width="800">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/5b1f4783-7613-4224-be89-e16a026155bb" width="900">
 8. By default, the `Datetime (UTC)` is showing the data by Month-Year. Let's change that to show the day the action was executed. In the query bar at the top, type `daily` and click `Go`.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/c8b6b05e-6c1b-4ffe-ab68-577f42257d61" width="650">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/781c4fb2-1407-4049-bf49-f879270dc4be" width="800">
 9. In order to visualize this data, we need to add a metric. In the query bar at the top, type `unique count id` and click `Go`.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/cd99aec7-e0f8-431e-a863-d69a92fc69e2" width="900">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/edf0ebac-b87a-420e-8635-ba95cd60f7a5" width="950">
 10. Now let's take these query and add a visualization. Click on the `View Chart` icon beneath the query bar.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/18cb558e-6f16-4c78-9613-87ce6310a7bb" width="400">
 11. A default visualization will appear. Let's make some modifications. Click on the `Change visualization` icon on the right.<br>
@@ -48,14 +48,14 @@ We'll show an example of how to create a query referencing data from the "Action
       - `Unique Count Id`
     - Slice with color:
       - `Environment`
-      - `Target Type`
+      - `Entity Type`
       - `Type`
     - Not visualized
       - `Description`<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/4e6cda16-49dd-4eb5-8ec9-696cf35aeba6" width="250">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/0f6ecb53-5a36-488c-a0d3-c39c95873a7e" width="250">
 15. Click `Apply`
 16. Your query and visualization are complete! You can now see the trend of executed actions over the last 30 days organized by Environment, Entity Type, and Action Type.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/59f56367-4ee7-4bab-b4da-47f5e5f3f07f" width="700">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/d3f38381-4a68-451c-98fe-d8005b0a6ee1" width="700">
 17. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/811cec07-9fe5-4c21-bf46-d439260d441d" width="350">
 18. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
