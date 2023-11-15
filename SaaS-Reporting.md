@@ -12,7 +12,7 @@ Along with the official documentation, tutorials cover step-by-step guides for i
   - [Action Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Action-Worksheet)
   - [Entity Metrics Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Entity-Metrics-Worksheet)
   - Cloud Entities Worksheet
-- How to Import an Answer/Liveboard
+- [Import Community Answers/Pinboards](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Importing-Answers-Liveboards)
 
 ## Community Answers & Liveboards
 Review the library of visualizations that have been created by the Turbonomic community. These are provided on an as-is basis and not officially supported.
