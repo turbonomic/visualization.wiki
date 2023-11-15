@@ -15,4 +15,5 @@ Along with the official documentation, tutorials cover step-by-step guides for i
 - How to Import an Answer/Liveboard
 
 ## Community Answers & Liveboards
-*link to repository with dashboards
+Review the library of visualizations that have been created by the Turbonomic community. These are provided on an as-is basis and are
+- [SaaS Reporting Repository](https://github.com/turbonomic/visualization/tree/main/saas-reporting)
