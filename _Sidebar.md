@@ -21,7 +21,7 @@
      - [Action Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Action-Worksheet)
      - [Entity Metrics Worksheet](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Entity-Metrics-Worksheet)
      - Cloud Entities Worksheet
-   - [How to Import Community Answers/Pinboards](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Importing-Answers-Liveboards)
+   - [Import Community Answers/Pinboards](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting-Tutorial-Importing-Answers-Liveboards)
 4. [Community Answers & Liveboards](https://github.com/turbonomic/visualization/wiki/SaaS-Reporting#community-created-dashboards)
 
 </details>
