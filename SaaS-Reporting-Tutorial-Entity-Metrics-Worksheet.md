@@ -33,34 +33,34 @@ We'll show an example of how to create a query referencing data from the "Entity
 8. Now let's add a formula that converts the latest vMem value from KB to GB for better legibility. 
    1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/af5c35f1-6ce6-47e3-b47b-87fddfb83073" width="250">
-   2. In the `Formula name` box, type `Latest Capacity (GB)`.<br>
+   2. In the `Formula name` box, type:<br>`Latest Capacity (GB)`.<br>
    3. In the formula box, type the following:<br>`if (group_max(Datetime (UTC))=Datetime (UTC)) then if(Metric Type ='vmem') then Capacity/1024/1024 else Capacity else null`<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/e2075cf4-7882-464d-9222-c6330fb1d152" width="800">
    4. Click `Save`
 9. Now let's add a formula that calculates the 95th Percentile.
    1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/391bdb71-582a-4c85-acc8-2475be542264" width="250">
-   2. In the `Formula name` box, type `95th Percentile`.<br>
-   3. In the formula box, type the following: `percentile(Utilization,95,'asc')`<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/338337ce-b506-49b2-9434-62587750acf8" width="600">
+   2. In the `Formula name` box, type:<br>`95th Percentile`.<br>
+   3. In the formula box, type the following:<br>`percentile(Utilization,95,'asc')`<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/338337ce-b506-49b2-9434-62587750acf8" width="800">
    4. Click `Save`
-10. Now let's sort and filter to show the Top 50 vMem consumers by 95th percentile. In the query box at the top, type `top 50 by 95th Percentile`.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/c42c8e36-c210-48cf-8c49-7ae5bc785ead" width="800">
+10. Now let's sort and filter to show the Top 50 vMem consumers by 95th percentile. In the query box at the top, type:<br>`top 50 by 95th Percentile`.<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/f90f66c4-84e0-4aaf-ba14-e4da9ae1dac0" width="1000">
 11. For legibility, let's set the Number format to be a "percentage" for the 95th Percentile column. 
     1. Hover over the `95th Percentile` column and click the three dots > click `Number Format`<br>
-       <img src="https://github.com/turbonomic/visualization/assets/30292381/ca359a2f-4907-4d1b-9028-a6f463dbeace" width="400">
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/ca359a2f-4907-4d1b-9028-a6f463dbeace" width="500">
     2. In the right sidebar, in the `Category` drop down, select `Percentage`.<br>
-       <img src="https://github.com/turbonomic/visualization/assets/30292381/5154bea9-a1c5-4b6c-9eda-922dc2ca7438" width="250">
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/5154bea9-a1c5-4b6c-9eda-922dc2ca7438" width="350">
 12. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/43542757-3d89-406d-a9af-5fb3ad4a76dc" width="250">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/43542757-3d89-406d-a9af-5fb3ad4a76dc" width="350">
 13. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
     - Name: `Top 50 VMs by VMem 95th Percentile`
-    - Description: `Plotting: Max, 95P, Average.`<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/7126ffc9-4c7e-4152-a1f5-5143eddf237c" width="350">
+    - Description: `Plotting: Max, 95P, Average`<br>
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/7126ffc9-4c7e-4152-a1f5-5143eddf237c" width="450">
 14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="350">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="450">
 15. You now have a table showing the Top 50 VMs by vMem utilization. Continue to the optional steps to visualize this on a chart.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/16c23914-8c7e-47d1-a4a1-6cfd6f6981a3" width="700">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/c857a821-7d96-4721-abdf-c2305b685bb1" width="800">
 16. **Optional**: Visualization and Legibility Improvements
     1. To visualize the difference between a VM's Maximum, 95th Percentile, and Average vMem values, let's switch to the chart View. Click on the `View Chart` icon beneath the query bar.<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/06b0c777-0fae-4b8d-b54c-96e9deccde40" width="350">
@@ -80,7 +80,7 @@ We'll show an example of how to create a query referencing data from the "Entity
        - Not visualized
          - `Metric Type`
          - `Latest Capacity (GB)`<br>
-       <img src="https://github.com/turbonomic/visualization/assets/30292381/496fe284-c61f-4606-95fa-562fc61caed3" width="250">
+       <img src="https://github.com/turbonomic/visualization/assets/30292381/4b8cedd0-5054-483b-b200-93cc63595900" width="350">
     5. Click `Apply`
     6. For legibility, if any Y-axis legends are plotted on the right, you can position them on the left by clicking on the Y-axis title drop-down > `Position` > `Left`<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/9744e865-817a-4066-86ab-9822d2df43ac" width="400">
