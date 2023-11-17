@@ -9,33 +9,33 @@ We'll show an example of how to create a query referencing data from the "Entity
 2. Click on the `Search data` button on the top.<br>
    <img src="https://github.com/turbonomic/visualization/assets/30292381/c7baad37-e9c4-4636-9e31-3d92c457f7c3" width="600">
 3. On the left, locate the `Sources` section. Click on the wrench to select a source.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/96c9454f-b503-4cf7-ae19-ce909a62f18c" width="200">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/96c9454f-b503-4cf7-ae19-ce909a62f18c" width="350">
 4. In the Worksheets section, check the box for the `Entity Metrics` worksheet. Click Done.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/1ca30af8-39b5-4268-9589-5d13e617b8a1" width="400">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/1ca30af8-39b5-4268-9589-5d13e617b8a1" width="600">
 5. Let's add some filters first to help speed up the query.
-   1. On the left-hand side, hover your mouse over `Time` and click the filter icon.<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/4c36376b-e8ec-4140-8f3b-4e074a0da429" width="250">
+   1. On the left-hand side, hover your mouse over `Datetime (UTC)` and click the filter icon.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/1163c1fd-3022-4e66-aa76-740b05d81c12" width="300">
    2. From the drop-down, select `Last`. Then fill out `30` and `Days`. Click `Apply`.<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/3dd9f243-ce9b-4a87-b90c-61fee5df647c" width="400">
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/e85f4c17-2cd3-4136-87e9-d7528af90ef5" width="600">
    3. In the query bar at the top, type `virtual_machine`. A drop-down will appear with suggested filters, click the `virtual_machine` for `Entity Type in Entity Metrics`.<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/9eb3cb8a-6672-42f2-b083-aa24cef2fb82" width="400">
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/f326f138-5117-49db-b161-c50df537f394" width="500">
    4. In the query bar at the top, type `vmem`. A drop-down will appear with suggested filters, click the `vmem` for `Metric Type in Entity Metrics`.<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/56be5c7b-4a2e-48b9-a21d-b7b858c18062" width="400">
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/33fb41c2-5afe-4855-81db-2128e84aa195" width="600">
 6. Now let's add some columns to our query. On the left-hand side, double-click on the following columns to add them to the query box at the top:
    - `Name` - the name of the VM
    - `Metric Type` - the metric name<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/d551b06a-fc91-496b-be46-8f677b3f94b1" width="800">
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/a8d20a65-5cfe-4a57-bdf9-7cbc4bfa0642" width="800">
 7. Now let's plot a few different utilization values. 
    1. In the query bar at the top, type `average Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/1732702c-3231-47e4-b8b8-9902ab05279e" width="600">
-   2. In the query bar at the top, type `max Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/d55e2918-2e27-4028-a070-be0c8c9fb8dc" width="600">
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/a0c46889-9ab1-4fa5-80b9-e568207fbe64" width="800">
+   2. In the query bar at the top, type `max Utilization`. A drop-down will appear with suggested values, click the `Utilization` from `Entity Metrics`.<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/99e8f064-eefb-4149-b9ac-4fc31c88b2ca" width="850">
 8. Now let's add a formula that converts the latest vMem value from KB to GB for better legibility. 
    1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/af5c35f1-6ce6-47e3-b47b-87fddfb83073" width="250">
    2. In the `Formula name` box, type `Latest Capacity (GB)`.<br>
-   3. In the formula box, type the following: `if (group_max(Time) = Time ) then if (Metric Type = 'vmem') then Capacity/1024/1024 else Capacity else null`<br>
-      <img src="https://github.com/turbonomic/visualization/assets/30292381/b9348440-1d0f-402f-9028-1e906feaa9e8" width="600">
+   3. In the formula box, type the following:<br>`if (group_max(Datetime (UTC))=Datetime (UTC)) then if(Metric Type ='vmem') then Capacity/1024/1024 else Capacity else null`<br>
+      <img src="https://github.com/turbonomic/visualization/assets/30292381/e2075cf4-7882-464d-9222-c6330fb1d152" width="800">
    4. Click `Save`
 9. Now let's add a formula that calculates the 95th Percentile.
    1. On the left-hand sidebar, locate `Formulas` and click the `+` button.<br>
