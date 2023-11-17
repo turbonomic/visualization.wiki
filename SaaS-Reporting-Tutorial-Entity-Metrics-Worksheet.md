@@ -52,13 +52,13 @@ We'll show an example of how to create a query referencing data from the "Entity
     2. In the right sidebar, in the `Category` drop down, select `Percentage`.<br>
        <img src="https://github.com/turbonomic/visualization/assets/30292381/5154bea9-a1c5-4b6c-9eda-922dc2ca7438" width="350">
 12. Now let's save this visualization (ThoughtSpot terminology: "Answer"). Click on the `More` icon (three dots) and select `Save`.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/43542757-3d89-406d-a9af-5fb3ad4a76dc" width="350">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/43542757-3d89-406d-a9af-5fb3ad4a76dc" width="300">
 13. Provide a `Name` and `Description` for your visualization and then click `Save Answer`.
     - Name: `Top 50 VMs by VMem 95th Percentile`
     - Description: `Plotting: Max, 95P, Average`<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/7126ffc9-4c7e-4152-a1f5-5143eddf237c" width="450">
 14. You can export the table as a XLSX, CSV, or PDF by click on the `More` icon (three dots) and selecting `Download` > `XLSX|CSV|PDF`.<br>
-    <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="450">
+    <img src="https://github.com/turbonomic/visualization/assets/30292381/46fd1e0e-b578-4ab8-bc23-13a2ace4655a" width="350">
 15. You now have a table showing the Top 50 VMs by vMem utilization. Continue to the optional steps to visualize this on a chart.<br>
     <img src="https://github.com/turbonomic/visualization/assets/30292381/c857a821-7d96-4721-abdf-c2305b685bb1" width="800">
 16. **Optional**: Visualization and Legibility Improvements
