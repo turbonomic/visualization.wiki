@@ -7,10 +7,10 @@ We'll show an example of how to create a query referencing data from the "Action
 1. Login to Thoughtspot.
 2. Click on the `Search data` button on the top.<br>
    <img src="https://github.com/turbonomic/visualization/assets/30292381/c7baad37-e9c4-4636-9e31-3d92c457f7c3" width="600">
-3. On the left, locate the `Sources` section. Click on the wrench to select a source.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/96c9454f-b503-4cf7-ae19-ce909a62f18c" width="200">
-4. In the `Worksheets` section, check the box for the `Actions` worksheet. Click `Done`.<br>
-   <img src="https://github.com/turbonomic/visualization/assets/30292381/ec9bfe03-27c0-4ce1-846a-954dbce5718d" width="400">
+3. On the left, click on `Select a Data Source`.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/8a8d18c6-0f3e-4bba-89bb-f0bd289bc64a" width="350">
+4. Locate the `Actions` worksheet and click `Select`.<br>
+   <img src="https://github.com/turbonomic/visualization/assets/30292381/7a13acb7-c20b-4428-bed5-f7b05d232df9" width="450">
 5. Let's add some filters first to help speed up the query. 
    1. On the left-hand side, hover your mouse over `Datetime (UTC)` and click the `filter` icon.<br>
       <img src="https://github.com/turbonomic/visualization/assets/30292381/26610066-4abf-4abf-bcc1-239285b9fa49" width="250">
